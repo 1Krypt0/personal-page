@@ -39,4 +39,4 @@ I hope to be able to keep this up for 2 more months, but so far I've been enjoyi
 
 > Sic Parvis Magna
 >
-> -- <cite>Motto of Sir Francis Drake</cite>
+> — <cite>Motto of Sir Francis Drake</cite>

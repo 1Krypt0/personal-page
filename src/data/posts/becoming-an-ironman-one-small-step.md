@@ -53,4 +53,4 @@ Actually, it started already 2 weeks ago, but as I said before, I procrastinated
 
 > Sic Parvis Magna
 >
-> -- <cite>Motto of Sir Francis Drake</cite>
+> — <cite>Motto of Sir Francis Drake</cite>

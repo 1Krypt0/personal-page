@@ -71,7 +71,7 @@ The only difference is that I choose to spend that free time trying to maintain 
 
 > Sic Parvis Magna
 >
-> -- <cite>Motto of Sir Francis Drake</cite>
+> — <cite>Motto of Sir Francis Drake</cite>
 
 [^1]: Suffering a tiny improvement is a more truthful statement, as I'm not sure if even today it is fully developed
 

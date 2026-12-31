@@ -53,5 +53,5 @@ So yeah, this is what I have been up to. Much has been done in the way of progre
 
 > Sic Parvis Magna
 >
-> -- <cite>Motto of Sir Francis Drake</cite>
+> — <cite>Motto of Sir Francis Drake</cite>
 

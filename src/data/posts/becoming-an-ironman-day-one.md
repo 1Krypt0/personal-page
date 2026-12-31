@@ -5,7 +5,7 @@ date: Jan 11, 2026
 
 > All men dream, but not equally. Those who dream by night in the dusty recesses of their minds, wake in the day to find that it was vanity: but the dreamers of the day are dangerous men, for they may act on their dreams with open eyes, to make them possible. This, I did.
 >
-> -- <cite>T.E Lawrence</cite>
+> — <cite>T.E Lawrence</cite>
 
 Back in 2024 I was struck with my first ever serious injury. While playing football with some friends, I suffered a bad tackle that dislocated my kneecap and had to be rushed to the hospital. To read about this event in detail, you can check out my [dedicated post on it](https://tiagopbrodrigues.com/posts/riding-an-ambulance-first-time).
 
@@ -62,4 +62,4 @@ Right now, I can only be sure that I need to go to sleep because I have training
 
 > Sic Parvis Magna
 >
-> -- <cite>Motto of Sir Francis Drake</cite>
+> — <cite>Motto of Sir Francis Drake</cite>
